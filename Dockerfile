@@ -18,6 +18,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libglib2.0-0 \
     && rm -rf /var/lib/apt/lists/*
 
+ARG CACHE_BUST=1
+
 # clone ComfyUI
 RUN git clone https://github.com/Comfy-Org/ComfyUI.git /app
 

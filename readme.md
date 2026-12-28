@@ -53,3 +53,5 @@ This is really not necessary unless you want to make changes.
 
 If you want to run it normally as a command line application and use the UI with your browser of choice, you can just grab 
 the compose file for your particular GPU vendor, put it in a folder you want your data to be in, and run `podman-compose -f [amd/intel/nvidia].yaml up`.
+
+You can also see the logs within ComfyUI.

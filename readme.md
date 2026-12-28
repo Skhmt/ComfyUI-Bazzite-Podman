@@ -1,5 +1,7 @@
 # Containerized ComfyUI on Bazzite
 
+[![Docker](https://github.com/Skhmt/ComfyUI-Bazzite-Podman/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/Skhmt/ComfyUI-Bazzite-Podman/actions/workflows/docker-publish.yml)
+
 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) + [ComfyUI-Manager](https://github.com/comfy-org/ComfyUI-Manager) + [SageAttention](https://github.com/thu-ml/SageAttention) (for nvidia)
 
 This simplifies the install, makes it look like a standalone application, isolates ComfyUI into a container as much as possible, and takes advantage of pre-installed software and drivers on Bazzite, like:
